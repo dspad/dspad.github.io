@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Developer & Gameplay Programmer</title>
+  <meta name="description" content="Senior Java developer exploring Unreal Engine, gameplay programming, and indie game dev." />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --bg:#0f1115; --text:#e6e8eb; --muted:#9aa3ad; --line:#1c2128; --brand:#7dd3fc;
+      --card:#141821; --radius:14px; --maxw:1000px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; background:var(--bg); color:var(--text); line-height:1.6}
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+
+    /* NavBar minimal */
+    header{position:sticky; top:0; background:rgba(15,17,21,.8); backdrop-filter:saturate(1.2) blur(8px); border-bottom:1px solid var(--line); z-index:50}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:56px}
+    .brand{display:flex; align-items:center; gap:10px}
+    .logo{width:24px; height:24px; border-radius:6px; background:linear-gradient(135deg,#7dd3fc,#a78bfa)}
+    nav ul{display:flex; gap:18px; list-style:none; padding:0; margin:0}
+    .hamburger{display:none; background:none; border:0; font-size:22px; color:var(--text)}
+    @media (max-width: 720px){ nav ul{display:none} .hamburger{display:block} .mobile{display:none; border-top:1px solid var(--line)} .mobile a{display:block; padding:12px 0; border-bottom:1px solid var(--line)} }
+
+    /* Sections */
+    section{padding:64px 0; border-bottom:1px solid var(--line)}
+    h1{font-size:clamp(28px,6vw,44px); line-height:1.15; margin:0 0 8px}
+    h2{font-size:clamp(22px,4.5vw,32px); margin:0 0 16px}
+    p{margin:0 0 10px}
+
+    /* Hero: photo left, text right */
+    .hero{display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center}
+    .photo{width:100%; aspect-ratio:1/1; border-radius:12px; background:#10131a; border:1px solid var(--line); object-fit:cover}
+    .subtitle{color:var(--muted)}
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
+    .chip{padding:6px 10px; border-radius:999px; border:1px solid var(--line); background:#12161f; color:#c4ccd6; font-size:13px}
+    @media (max-width: 720px){ .hero{grid-template-columns:1fr} }
+
+    /* About */
+    .lead{color:var(--muted)}
+
+    /* Works */
+    .grid{display:grid; gap:16px}
+    .grid.cols-2{grid-template-columns:1fr 1fr}
+    @media (max-width: 860px){ .grid.cols-2{grid-template-columns:1fr} }
+    .card{padding:16px; border:1px solid var(--line); border-radius:var(--radius); background:#12161f}
+    .cover{width:100%; aspect-ratio:16/9; border-radius:10px; background:#0e1219; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; color:#8b96a3; font-size:14px; margin-bottom:10px}
+
+    /* Contact */
+    .btn{display:inline-block; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:#141821; color:var(--text)}
+
+    footer{padding:28px 0; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <!-- NavBar -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <div class="logo" aria-hidden="true"></div>
+        <strong>Your Name</strong>
+      </a>
+      <nav aria-label="Primary">
+        <button class="hamburger" aria-label="Open menu" aria-controls="mobile" aria-expanded="false">☰</button>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="https://yourblog.example" target="_blank" rel="noopener">Blog ↗</a></li>
+        </ul>
+        <div id="mobile" class="container mobile">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#works">Works</a>
+          <a href="https://yourblog.example" target="_blank" rel="noopener">Blog ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home">
+      <div class="container hero">
+        <img class="photo" src="/your-photo.jpg" alt="Portrait of Your Name" />
+        <div>
+          <h1>Your Name</h1>
+          <p class="subtitle">I build reliable backend systems (Java, Spring, microservices) and explore <strong>Unreal Engine</strong> gameplay programming to craft small, polished experiences.</p>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Microservices</span>
+            <span class="chip">Unreal Engine</span>
+            <span class="chip">C++</span>
+            <span class="chip">Gameplay Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <h2>About</h2>
+        <p class="lead">I’m a developer based in Italy with a background in Java (since 2008) and a growing focus on Unreal Engine gameplay programming. I enjoy building systems that are simple to reason about, flexible to extend, and fun to use.</p>
+        <p class="lead">Currently working remotely in a healthy environment while exploring a gradual, low‑risk path toward more creative and autonomous projects.</p>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works">
+      <div class="container">
+        <h2>Selected Work</h2>
+        <div class="grid cols-2">
+          <!-- Work item 1 -->
+          <article class="card">
+            <div class="cover">Screenshot / GIF</div>
+            <h3>Submarine Narrative Prototype</h3>
+            <p class="lead">A 30–40 minute narrative prototype about isolation and survival. Countdown‑driven gameplay systems.</p>
+            <div class="chips" style="margin:8px 0 10px">
+              <span class="chip">Unreal</span>
+              <span class="chip">C++</span>
+              <span class="chip">Gameplay</span>
+            </div>
+            <p>
+              <a href="#" aria-label="View on Itch.io">Itch.io ↗</a> ·
+              <a href="#" aria-label="View source on GitHub">GitHub ↗</a>
+            </p>
+          </article>
+          <!-- Work item 2 -->
+          <article class="card">
+            <div class="cover">Screenshot / GIF</div>
+            <h3>Unreal Event System Plugin</h3>
+            <p class="lead">Decoupled event/timer system with interrupt & skip handling for narrative sequences.</p>
+            <div class="chips" style="margin:8px 0 10px">
+              <span class="chip">Unreal</span>
+              <span class="chip">C++</span>
+              <span class="chip">Systems</span>
+            </div>
+            <p>
+              <a href="#" aria-label="View on Marketplace">Marketplace ↗</a> ·
+              <a href="#" aria-label="View documentation">Docs ↗</a>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2>Get in touch</h2>
+        <p class="lead">For small collaborations, plugin ideas, or feedback on a prototype, feel free to reach out.</p>
+        <p><a class="btn" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></p>
+        <p class="lead">Find me on <a href="#">LinkedIn</a> · <a href="#">GitHub</a> · <a href="#">Itch.io</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>© <span id="year"></span> Your Name. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.querySelector('.hamburger');
+    const mobile = document.getElementById('mobile');
+    if(btn){
+      btn.addEventListener('click',()=>{
+        const open = mobile.style.display === 'block';
+        mobile.style.display = open ? 'none' : 'block';
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+    }
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
