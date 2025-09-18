@@ -3,67 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Name — Developer & Gameplay Programmer</title>
+  <title>Daniele Spadoni — Developer & Gameplay Programmer</title>
   <meta name="description" content="Senior Java developer exploring Unreal Engine, gameplay programming, and indie game dev." />
   <link rel="icon" href="/favicon.ico" />
-  <style>
-    :root{
-      --bg:#0f1115; --text:#e6e8eb; --muted:#9aa3ad; --line:#1c2128; --brand:#7dd3fc;
-      --card:#141821; --radius:14px; --maxw:1000px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; background:var(--bg); color:var(--text); line-height:1.6}
-    a{color:var(--brand); text-decoration:none}
-    a:hover{text-decoration:underline}
-    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
-
-    /* NavBar minimal */
-    header{position:sticky; top:0; background:rgba(15,17,21,.8); backdrop-filter:saturate(1.2) blur(8px); border-bottom:1px solid var(--line); z-index:50}
-    .nav{display:flex; align-items:center; justify-content:space-between; height:56px}
-    .brand{display:flex; align-items:center; gap:10px}
-    .logo{width:24px; height:24px; border-radius:6px; background:linear-gradient(135deg,#7dd3fc,#a78bfa)}
-    nav ul{display:flex; gap:18px; list-style:none; padding:0; margin:0}
-    .hamburger{display:none; background:none; border:0; font-size:22px; color:var(--text)}
-    @media (max-width: 720px){ nav ul{display:none} .hamburger{display:block} .mobile{display:none; border-top:1px solid var(--line)} .mobile a{display:block; padding:12px 0; border-bottom:1px solid var(--line)} }
-
-    /* Sections */
-    section{padding:64px 0; border-bottom:1px solid var(--line)}
-    h1{font-size:clamp(28px,6vw,44px); line-height:1.15; margin:0 0 8px}
-    h2{font-size:clamp(22px,4.5vw,32px); margin:0 0 16px}
-    p{margin:0 0 10px}
-
-    /* Hero: photo left, text right */
-    .hero{display:grid; grid-template-columns:220px 1fr; gap:24px; align-items:center}
-    .photo{width:100%; aspect-ratio:1/1; border-radius:12px; background:#10131a; border:1px solid var(--line); object-fit:cover}
-    .subtitle{color:var(--muted)}
-    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px}
-    .chip{padding:6px 10px; border-radius:999px; border:1px solid var(--line); background:#12161f; color:#c4ccd6; font-size:13px}
-    @media (max-width: 720px){ .hero{grid-template-columns:1fr} }
-
-    /* About */
-    .lead{color:var(--muted)}
-
-    /* Works */
-    .grid{display:grid; gap:16px}
-    .grid.cols-2{grid-template-columns:1fr 1fr}
-    @media (max-width: 860px){ .grid.cols-2{grid-template-columns:1fr} }
-    .card{padding:16px; border:1px solid var(--line); border-radius:var(--radius); background:#12161f}
-    .cover{width:100%; aspect-ratio:16/9; border-radius:10px; background:#0e1219; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; color:#8b96a3; font-size:14px; margin-bottom:10px}
-
-    /* Contact */
-    .btn{display:inline-block; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:#141821; color:var(--text)}
-
-    footer{padding:28px 0; color:var(--muted)}
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <!-- NavBar -->
   <header>
     <div class="container nav">
       <a class="brand" href="#home" aria-label="Go to home">
-        <div class="logo" aria-hidden="true"></div>
-        <strong>Your Name</strong>
+  
       </a>
       <nav aria-label="Primary">
         <button class="hamburger" aria-label="Open menu" aria-controls="mobile" aria-expanded="false">☰</button>
@@ -73,7 +23,7 @@
           <li><a href="#works">Works</a></li>
           <li><a href="https://yourblog.example" target="_blank" rel="noopener">Blog ↗</a></li>
         </ul>
-        <div id="mobile" class="container mobile">
+        <div id="mobile" class="mobile">
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#works">Works</a>
@@ -87,10 +37,10 @@
     <!-- HERO -->
     <section id="home">
       <div class="container hero">
-        <img class="photo" src="/your-photo.jpg" alt="Portrait of Your Name" />
+        <img class="photo" src="heropic.png" alt="Daniele SPadoni" />
         <div>
-          <h1>Your Name</h1>
-          <p class="subtitle">I build reliable backend systems (Java, Spring, microservices) and explore <strong>Unreal Engine</strong> gameplay programming to craft small, polished experiences.</p>
+          <h1>Daniele Spadoni</h1>
+          <p class="subtitle">A Spring Boot developer crafting backend microservices by day. A gameplay programmer exploring Unreal Engine 5 by night.</p>
           <div class="chips">
             <span class="chip">Java</span>
             <span class="chip">Spring Boot</span>
@@ -107,8 +57,10 @@
     <section id="about">
       <div class="container">
         <h2>About</h2>
-        <p class="lead">I’m a developer based in Italy with a background in Java (since 2008) and a growing focus on Unreal Engine gameplay programming. I enjoy building systems that are simple to reason about, flexible to extend, and fun to use.</p>
-        <p class="lead">Currently working remotely in a healthy environment while exploring a gradual, low‑risk path toward more creative and autonomous projects.</p>
+        <p class="lead">I am a programmer based in Rome, Italy, specializing in Java technologies since 2008. Starting my career as a Full Stack Developer, I later specialized in <strong>Java Spring Boot</strong> backend development, refining my skills in requirements gathering, use case development, test-oriented programming, and software bug resolution.</p>
+        <p class="lead">My professional experience spans both the private sector (railway transport and sports associations) and public institutions (antitrust, anti-corruption, and the National Institute of Social Security - INPS). Over the years, I have honed my skills in flexibility and scalability by working in Agile environments, which has significantly increased my operational efficiency.</p>
+		<p class="lead">Since 2023, in my spare time, I have been exploring the world of game development as a C++ programmer using <strong>Unreal Engine</strong> with <strong>Bastet Paw</strong>, an informal team of volunteer developers. I also enjoy broadening my perspective by occasionally exploring other engines and tools like Unity, Godot, and Pico-8. We are currently working on a project called <strong>Hungerless</strong>, where I am responsible for gameplay and in-game event management. My role within the team is to leverage the development methodologies I've mastered as a Java developer to enhance our productivity while fostering a strong sense of camaraderie and passion for our work.</p>
+		<p class="lead">Outside of programming, I am passionate about cinema and, obviously, video games—particularly narrative-driven titles. I'm also a huge music enthusiast, with a deep love for punk, post-punk, gothic rock, and industrial music.</p>
       </div>
     </section>
 
